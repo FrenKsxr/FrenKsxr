@@ -1,28 +1,7 @@
 <!-- ============================================================ -->
 <!--                          HEADER                              -->
 <!-- ============================================================ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b0f2b,50:1b2a6b,100:00d9ff&height=260&section=header&text=Frenyer%20Segura&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=%E2%9C%A6%20Software%20%26%20Multiplatform%20Developer%20%E2%9C%A6&descSize=20&descAlignY=64&animation=fadeIn" alt="Banner" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/FrenKsxr">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=720&height=50&lines=Hola%2C+soy+Frenyer+%7C+FrenKsxr+%F0%9F%91%8B;Desarrollador+de+Software+y+Multiplataforma;Particip%C3%A9+en+el+NASA+Space+Apps+Challenge+%F0%9F%9B%B0%EF%B8%8F;Mi+meta%3A+ganar+un+hackathon+%F0%9F%8F%86;Aprendiendo%2C+construyendo+y+mejorando+cada+d%C3%ADa+%F0%9F%9A%80" alt="Texto animado" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/frenyer-segura-094b6b213/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Frenyer%20Segura-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/FrenKsxr" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-FrenKsxr-0b0f2b?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=FrenKsxr&label=VISITAS&color=00d9ff&style=for-the-badge&labelColor=0b0f2b" alt="Visitas" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/FrenKsxr?tab=followers"><img src="https://img.shields.io/github/followers/FrenKsxr?label=Seguidores&style=flat-square&logo=github&color=00d9ff&labelColor=0b0f2b" alt="Seguidores" /></a>
-  <a href="https://github.com/FrenKsxr?tab=repositories"><img src="https://img.shields.io/github/stars/FrenKsxr?label=Stars&style=flat-square&logo=starship&color=00d9ff&labelColor=0b0f2b" alt="Stars" /></a>
-  <img src="https://img.shields.io/badge/NASA%20Space%20Apps-Participante-1b2a6b?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps" />
-  <img src="https://img.shields.io/badge/Open%20Source-Aprendiendo-00d9ff?style=flat-square&logo=opensourceinitiative&logoColor=0b0f2b" alt="Open Source" />
-</p>
+<h1 align="center">✦ Frenyer Segura ✦</h1> <h3 align="center">Software & Multiplatform Developer</h3> <p align="center"> <a href="https://github.com/FrenKsxr"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=720&height=50&lines=Hola%2C+soy+Frenyer+%7C+FrenKsxr+%F0%9F%91%8B;Desarrollador+de+Software+y+Multiplataforma;Particip%C3%A9+en+el+NASA+Space+Apps+Challenge+%F0%9F%9B%B0%EF%B8%8F;Mi+meta%3A+ganar+un+hackathon+%F0%9F%8F%86;Aprendiendo%2C+construyendo+y+mejorando+cada+d%C3%ADa+%F0%9F%9A%80" alt="Texto animado" /> </a> </p> <p align="center"> <a href="https://www.linkedin.com/in/frenyer-segura-094b6b213/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Frenyer%20Segura-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/FrenKsxr" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-FrenKsxr-0b0f2b?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub" /></a> <img src="https://komarev.com/ghpvc/?username=FrenKsxr&label=VISITAS&color=00d9ff&style=for-the-badge&labelColor=0b0f2b" alt="Visitas" /> </p> <p align="center"> <a href="https://github.com/FrenKsxr?tab=followers"><img src="https://img.shields.io/github/followers/FrenKsxr?label=Seguidores&style=flat-square&logo=github&color=00d9ff&labelColor=0b0f2b" alt="Seguidores" /></a> <a href="https://github.com/FrenKsxr?tab=repositories"><img src="https://img.shields.io/github/stars/FrenKsxr?label=Stars&style=flat-square&logo=starship&color=00d9ff&labelColor=0b0f2b" alt="Stars" /></a> <img src="https://img.shields.io/badge/NASA%20Space%20Apps-Participante-1b2a6b?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps" /> <img src="https://img.shields.io/badge/Open%20Source-Aprendiendo-00d9ff?style=flat-square&logo=opensourceinitiative&logoColor=0b0f2b" alt="Open Source" /> </p>
 
 <!-- ============================================================ -->
 <!--                         SOBRE MÍ                             -->
