@@ -1,11 +1,44 @@
 <!-- ============================================================ -->
 <!--                          HEADER                              -->
 <!-- ============================================================ -->
-<h1 align="center">✦ Frenyer Segura ✦</h1> <h3 align="center">Software & Multiplatform Developer</h3> <p align="center"> <a href="https://github.com/FrenKsxr"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=720&height=50&lines=Hola%2C+soy+Frenyer+%7C+FrenKsxr+%F0%9F%91%8B;Desarrollador+de+Software+y+Multiplataforma;Particip%C3%A9+en+el+NASA+Space+Apps+Challenge+%F0%9F%9B%B0%EF%B8%8F;Mi+meta%3A+ganar+un+hackathon+%F0%9F%8F%86;Aprendiendo%2C+construyendo+y+mejorando+cada+d%C3%ADa+%F0%9F%9A%80" alt="Texto animado" /> </a> </p> <p align="center"> <a href="https://www.linkedin.com/in/frenyer-segura-094b6b213/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Frenyer%20Segura-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/FrenKsxr" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-FrenKsxr-0b0f2b?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub" /></a> <img src="https://komarev.com/ghpvc/?username=FrenKsxr&label=VISITAS&color=00d9ff&style=for-the-badge&labelColor=0b0f2b" alt="Visitas" /> </p> <p align="center"> <a href="https://github.com/FrenKsxr?tab=followers"><img src="https://img.shields.io/github/followers/FrenKsxr?label=Seguidores&style=flat-square&logo=github&color=00d9ff&labelColor=0b0f2b" alt="Seguidores" /></a> <a href="https://github.com/FrenKsxr?tab=repositories"><img src="https://img.shields.io/github/stars/FrenKsxr?label=Stars&style=flat-square&logo=starship&color=00d9ff&labelColor=0b0f2b" alt="Stars" /></a> <img src="https://img.shields.io/badge/NASA%20Space%20Apps-Participante-1b2a6b?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps" /> <img src="https://img.shields.io/badge/Open%20Source-Aprendiendo-00d9ff?style=flat-square&logo=opensourceinitiative&logoColor=0b0f2b" alt="Open Source" /> </p>
+<h1 align="center">✦ Frenyer Segura ✦</h1>
+<h3 align="center">Software & Multiplatform Developer</h3>
+
+<p align="center">
+  <a href="https://github.com/FrenKsxr">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=720&height=50&lines=Hola%2C+soy+Frenyer+%7C+FrenKsxr+%F0%9F%91%8B;Desarrollador+de+Software+y+Multiplataforma;Particip%C3%A9+en+el+NASA+Space+Apps+Challenge+%F0%9F%9B%B0%EF%B8%8F;Mi+meta%3A+ganar+un+hackathon+%F0%9F%8F%86;Aprendiendo%2C+construyendo+y+mejorando+cada+d%C3%ADa+%F0%9F%9A%80" alt="Texto animado" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/frenyer-segura-094b6b213/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Frenyer%20Segura-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/FrenKsxr" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-FrenKsxr-0b0f2b?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=FrenKsxr&label=VISITAS&color=00d9ff&style=for-the-badge&labelColor=0b0f2b" alt="Visitas" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/FrenKsxr?tab=followers"><img src="https://img.shields.io/github/followers/FrenKsxr?label=Seguidores&style=flat-square&logo=github&color=00d9ff&labelColor=0b0f2b" alt="Seguidores" /></a>
+  <a href="https://github.com/FrenKsxr?tab=repositories"><img src="https://img.shields.io/github/stars/FrenKsxr?label=Stars&style=flat-square&logo=starship&color=00d9ff&labelColor=0b0f2b" alt="Stars" /></a>
+  <img src="https://img.shields.io/badge/NASA%20Space%20Apps-Participante-1b2a6b?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps" />
+  <img src="https://img.shields.io/badge/Open%20Source-Aprendiendo-00d9ff?style=flat-square&logo=opensourceinitiative&logoColor=0b0f2b" alt="Open Source" />
+</p>
+
+<!-- Índice: actualiza estos enlaces si cambias los nombres de las secciones. -->
+## Contenido
+
+- [Sobre mí](#sobre-mi)
+- [NASA Space Apps Challenge](#nasa-space-apps)
+- [Metas](#metas)
+- [Tech Stack](#stack)
+- [Estadísticas](#estadisticas)
+- [Actividad](#actividad)
+- [Contacto](#contacto)
+- [Automatizaciones](#automatizaciones)
 
 <!-- ============================================================ -->
 <!--                         SOBRE MÍ                             -->
 <!-- ============================================================ -->
+<a id="sobre-mi"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=%E2%9C%A6%20%20SOBRE%20M%C3%8D&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="Sobre mí" />
 
 <table>
@@ -34,6 +67,7 @@ const frenyer = {
 <!-- ============================================================ -->
 <!--                      NASA SPACE APPS                         -->
 <!-- ============================================================ -->
+<a id="nasa-space-apps"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=%F0%9F%9B%B0%EF%B8%8F%20%20NASA%20SPACE%20APPS%20CHALLENGE&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="NASA Space Apps" />
 
 <p align="center">
@@ -54,6 +88,7 @@ const frenyer = {
 <!-- ============================================================ -->
 <!--                          METAS                               -->
 <!-- ============================================================ -->
+<a id="metas"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=%F0%9F%8E%AF%20%20MI%20CAMINO%20Y%20METAS&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="Metas" />
 
 <table align="center" width="100%">
@@ -79,6 +114,7 @@ const frenyer = {
 <!-- ============================================================ -->
 <!--                          STACK                               -->
 <!-- ============================================================ -->
+<a id="stack"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=%F0%9F%9B%A0%EF%B8%8F%20%20TECH%20STACK&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="Tech Stack" />
 
 <p align="center">
@@ -93,7 +129,23 @@ Ejemplo: https://skillicons.dev/icons?i=ts,nodejs,python,mysql&theme=dark
 <!-- ============================================================ -->
 <!--                          STATS                               -->
 <!-- ============================================================ -->
+<a id="estadisticas"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=%F0%9F%93%8A%20%20ESTAD%C3%8DSTICAS&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="Estadísticas" />
+
+<!-- Tarjetas generadas por .github/workflows/profile-summary-cards.yml en la rama main. -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/FrenKsxr/FrenKsxr/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Detalles del perfil" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/FrenKsxr/FrenKsxr/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Lenguajes por repositorio" width="48%" />
+  <img src="https://raw.githubusercontent.com/FrenKsxr/FrenKsxr/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Lenguajes de commits" width="48%" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/FrenKsxr/FrenKsxr/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Tarjeta de estadísticas" width="48%" />
+  <img src="https://raw.githubusercontent.com/FrenKsxr/FrenKsxr/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Horario productivo" width="48%" />
+</div>
 
 <div align="center">
   <a href="https://github.com/FrenKsxr?tab=repositories">
@@ -111,6 +163,7 @@ Ejemplo: https://skillicons.dev/icons?i=ts,nodejs,python,mysql&theme=dark
 <!-- ============================================================ -->
 <!--                        ACTIVIDAD                             -->
 <!-- ============================================================ -->
+<a id="actividad"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=%F0%9F%93%88%20%20ACTIVIDAD&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="Actividad" />
 
 <div align="center">
@@ -119,6 +172,7 @@ Ejemplo: https://skillicons.dev/icons?i=ts,nodejs,python,mysql&theme=dark
 
 <br />
 
+<!-- SVG publicados en la rama output por .github/workflows/generate-snake.yml. -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FrenKsxr/FrenKsxr/output/github-snake-dark.svg" />
@@ -130,6 +184,7 @@ Ejemplo: https://skillicons.dev/icons?i=ts,nodejs,python,mysql&theme=dark
 <!-- ============================================================ -->
 <!--                         CONTACTO                             -->
 <!-- ============================================================ -->
+<a id="contacto"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=%F0%9F%A4%9D%20%20CONECTEMOS&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="Contacto" />
 
 <p align="center">
@@ -139,6 +194,18 @@ Ejemplo: https://skillicons.dev/icons?i=ts,nodejs,python,mysql&theme=dark
 <p align="center">
   <a href="https://www.linkedin.com/in/frenyer-segura-094b6b213/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Conectar%20en%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <!-- <a href="mailto:tucorreo@ejemplo.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-00d9ff?style=for-the-badge&logo=gmail&logoColor=0b0f2b" alt="Email" /></a> -->
+</p>
+
+<!-- ============================================================ -->
+<!--                     AUTOMATIZACIONES                         -->
+<!-- ============================================================ -->
+<a id="automatizaciones"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2b,100:1b2a6b&height=44&section=header&text=AUTOMATIZACIONES&fontSize=18&fontColor=00d9ff&fontAlign=8&fontAlignY=55" width="100%" alt="Automatizaciones" />
+
+<p>
+  Las tarjetas se actualizan con <a href=".github/workflows/profile-summary-cards.yml">Profile Summary Cards</a>
+  y la serpiente con <a href=".github/workflows/generate-snake.yml">Generate Snake</a>.
+  Puedes ejecutarlos manualmente desde la pestaña <b>Actions</b>; las imágenes aparecerán al terminar la primera ejecución.
 </p>
 
 <div align="center">
